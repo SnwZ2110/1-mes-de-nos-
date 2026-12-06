@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1 mês de nós 💜</title>
+<style>
+:root{--bg:#fbf1f4;--ink:#2a1442;--soft:#6b5580;--card:#fff;--line:#e7d3e6;--fire:#ff6a2b;--melon:#6fbf73;--plum:#7a3fb0;--bar2:#ff6a2b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0d2e;--ink:#fbeaf3;--soft:#c3a9dc;--card:#2a1646;--line:#45296b;--fire:#ff8a4f;--melon:#9fe0a2;--plum:#c9a0ff;--bar2:#ff8a4f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a0d2e;--ink:#fbeaf3;--soft:#c3a9dc;--card:#2a1646;--line:#45296b;--fire:#ff8a4f;--melon:#9fe0a2;--plum:#c9a0ff;--bar2:#ff8a4f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:34rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+h1,h2{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.1;margin:0}
+h1{font-size:clamp(2.4rem,11vw,3.4rem);font-style:italic}
+h2{font-size:1.65rem;margin:3.2rem 0 .4rem}
+.sub{color:var(--soft);margin:.3rem 0 1.2rem}
+.hero p{margin:.9rem 0 0;font-size:1.1rem}
+.hero b{color:var(--plum)}
+.fire{display:block;margin:1.6rem auto .4rem;border:0;background:none;font-size:6.5rem;line-height:1;cursor:pointer;padding:.2rem .6rem;border-radius:1rem;-webkit-tap-highlight-color:transparent}
+.fire:focus-visible,summary:focus-visible,.go:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.fire.pop{animation:pop .45s ease}
+@keyframes pop{30%{transform:scale(1.3) rotate(-6deg)}60%{transform:scale(.95) rotate(4deg)}}
+.say{min-height:4.6rem;text-align:center;font-family:Georgia,serif;font-style:italic;font-size:1.15rem;margin:0 auto;max-width:26rem}
+.cnt{text-align:center;color:var(--soft);font-size:.9rem;margin:.4rem 0 0}
+.tl{list-style:none;margin:1rem 0 0;padding:0 0 0 1.2rem;border-left:3px solid var(--melon)}
+.tl li{position:relative;padding:0 0 1.4rem 1rem}
+.tl li::before{content:"";position:absolute;left:-1.72rem;top:.45rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--melon);border:3px solid var(--bg)}
+.tl strong{display:block;color:var(--plum)}
+.score{background:var(--card);border:2px solid var(--line);border-radius:1.4rem 1.4rem 1.4rem .3rem;padding:1.2rem}
+.row{margin:0 0 1.3rem}
+.row:last-of-type{margin-bottom:.8rem}
+.row h3{font-size:1rem;margin:0 0 .5rem}
+.bar{display:flex;align-items:center;gap:.6rem;margin:.3rem 0;font-size:.92rem}
+.bar span:first-child{width:4.6rem;flex:none}
+.bar i{display:block;height:1.1rem;border-radius:.3rem;background:var(--plum);width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.bar.g i{background:var(--bar2)}
+.bar em{font-style:normal;font-weight:700;min-width:2.6rem}
+.score p{margin:.4rem 0 0;color:var(--soft)}
+details{background:var(--card);border:2px solid var(--line);margin:.8rem 0;border-radius:.4rem 1.4rem 1.4rem 1.4rem}
+summary{cursor:pointer;padding:1rem 1.1rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"💌";transition:transform .3s}
+details[open] summary::after{content:"💜";transform:rotate(12deg)}
+details p{margin:0;padding:0 1.1rem 1.1rem;font-family:Georgia,serif;font-style:italic}
+.prom{padding:0;margin:.6rem 0 0;list-style:none}
+.prom li{padding:.7rem 0 .7rem 2rem;border-bottom:1px dashed var(--line);position:relative}
+.prom li::before{content:"🤞";position:absolute;left:0}
+.letter{font-family:Georgia,serif;font-size:1.12rem;line-height:1.75}
+.letter p{margin:0 0 1.1rem}
+.go{display:block;width:100%;margin:2rem 0 1rem;padding:1rem 1.2rem;border:0;border-radius:1rem;background:var(--fire);color:#2a0f00;font:700 1.1rem system-ui,sans-serif;cursor:pointer}
+.end{display:none;background:var(--card);border:2px solid var(--melon);border-radius:1.4rem;padding:1.3rem;text-align:left}
+.end.show{display:block;animation:pop .6s ease}
+.end p{margin:.2rem 0 .9rem}
+.sign{font-family:Georgia,serif;font-style:italic;font-size:1.2rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <h1>Um mês de nós, Gabi.</h1>
+  <p id="days">Faz tempo que eu mandei a primeira mensagem.</p>
+  <button class="fire" id="fire" aria-label="Alimentar a Rasputia">🔥</button>
+  <p class="say" id="say" aria-live="polite">Toca na Rasputia. Ela guarda recados meus pra você.</p>
+  <p class="cnt" id="cnt"></p>
+</section>
+
+<h2>Como a gente chegou aqui</h2>
+<p class="sub">Só o que importa, na ordem.</p>
+<ul class="tl">
+  <li><strong>16 de outubro</strong>Eu mandei a primeira mensagem e você respondeu.</li>
+  <li><strong>Os dias seguintes</strong>A gente foi virando parte do dia um do outro.</li>
+  <li><strong>6 de novembro</strong>Eu pedi, você aceitou. Começou o namoro.</li>
+  <li><strong>Desde então</strong>Cada dia a mais ao seu lado, e muito “te amo”.</li>
+  <li><strong>6 de dezembro</strong>Hoje. Um mês, e eu continuo te olhando com os mesmos olhos do primeiro dia.</li>
+</ul>
+
+<h2>Uma carta, do meu jeito</h2>
+<div class="letter">
+  <p>Gabi,</p>
+  <p>Eu não sou bom em colocar sentimento em palavras, então vou tentar do jeito mais simples: você apareceu quando eu menos esperava e mudou a forma como eu vejo o meu dia. Hoje, quando algo bom acontece, a primeira coisa que eu quero é te contar.</p>
+  <p>Eu não sou perfeito, e você já viu isso. Eu me preocupo demais, levo brincadeira a sério e às vezes erro sem querer. Nada disso é falta de amor. É eu aprendendo, e prometo continuar aprendendo, por você e por nós.</p>
+  <p>Eu te amo no dia leve e te amo no dia pesado. No dia de chuva, de mau humor, de saudade. Quero fazer dar certo, e quero passar por tudo ao seu lado, não importa o quê, desde que seja com você.</p>
+  <p>Obrigado pela paciência comigo, por rir das minhas piadas ruins e por me chamar de corazoncito de melón. Eu escolho você hoje, amanhã e em todos os meses que vierem.</p>
+</div>
+
+<h2>Abra quando…</h2>
+<p class="sub">Cartinhas pra qualquer dia.</p>
+<details><summary>…estiver com saudade</summary><p>Fecha o olho e imagina o meu abraço. Em breve ele chega de verdade.</p></details>
+<details><summary>…o dia estiver pesado</summary><p>Respira. Eu estou do seu lado, de perto ou de longe. O dia passa, e a gente passa junto.</p></details>
+<details><summary>…quiser sorrir</summary><p>Lembra de mim sorrindo sozinho olhando pra você? Continuo assim, toda vez que lembro de você.</p></details>
+
+<h2>Pro mês 2, eu prometo</h2>
+<ul class="prom">
+  <li>Fazer dar certo, mesmo nos dias difíceis.</li>
+  <li>Levar a sua mochila, sempre.</li>
+  <li>Dar o meu melhor pra cuidar de você.</li>
+  <li>Sempre tentar te fazer sorrir.</li>
+</ul>
+
+<button class="go" id="go">Abrir o último recado</button>
+<div class="end" id="end">
+  <p>Tem surpresas esperando por você. Aguenta mais um pouquinho 💜</p>
+  <p>Eu erro, eu sei. Mas o que eu sinto por você não erra: eu te amo, e quero estar com você em tudo que vier.</p>
+  <p>Te amo muito mais. Sim, isso é um debate, e eu vou continuar ganhando.</p>
+  <p class="sign">Seu corazoncito de melón,<br>Murilo 💜</p>
+</div>
+</main>
+<script>
+(function(){
+  var d=Math.floor((new Date()-new Date(2026,9,16))/864e5);
+  var t=document.getElementById("days");
+  if(d>0){t.textContent="Faz "+d+" dias que eu mandei a primeira mensagem."}
+  var lines=[
+    "Eu escolho você, todo dia.",
+    "Eu erro, mas nunca erro no quanto eu te amo.",
+    "Você é linda, e eu vou continuar falando até você acreditar.",
+    "Previsão do tempo: 100% de chance de beijinho, sem chuva.",
+    "Não importa o dia, eu quero estar ao seu lado.",
+    "Eu te amo muuuito mais. Sim, é um debate, e eu vou continuar defendendo.",
+    "O seu abraço é o meu lugar favorito.",
+    "Chega de me tocar. Vai ler o resto, tem carta."
+  ];
+  var n=0,f=document.getElementById("fire"),s=document.getElementById("say"),c=document.getElementById("cnt");
+  f.addEventListener("click",function(){
+    s.textContent=lines[n%lines.length];n++;
+    c.textContent="Rasputia foi alimentada "+n+(n===1?" vez":" vezes");
+    f.classList.remove("pop");void f.offsetWidth;f.classList.add("pop");
+  });
+  document.getElementById("go").addEventListener("click",function(){
+    var e=document.getElementById("end");e.classList.add("show");this.style.display="none";
+    e.scrollIntoView({behavior:"smooth",block:"center"});
+  });
+})();
+</script>
+</body>
+</html>
